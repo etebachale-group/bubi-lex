@@ -13,12 +13,12 @@ const SiteFooter = () => {
             <p className="text-xs">
               Desarrollado por{" "}
               <a 
-                href="https://etebachale-group.github.io/cvfernandochaleeteba.github.io/" 
+                href="https://etebachale.rotteri.com/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="hover:underline font-medium text-foreground/80 hover:text-foreground transition-colors"
               >
-                Eteba Chale Group
+                Eteba Chale
               </a>
             </p>
           </div>
